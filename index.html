@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>São João do Cerrado - Brasília DF</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #fff8e7;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #d35400, #f39c12);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 20px;
+    }
+
+    nav {
+      background-color: #8e3b00;
+      text-align: center;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 0;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      color: #b34700;
+      margin-bottom: 15px;
+      font-size: 30px;
+      border-left: 6px solid #f39c12;
+      padding-left: 10px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card h3 {
+      color: #d35400;
+      margin-bottom: 10px;
+    }
+
+    .banner {
+      background-color: #ffe0a3;
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .programacao li {
+      background: white;
+      margin: 10px 0;
+      padding: 15px;
+      border-left: 5px solid #d35400;
+      list-style: none;
+      border-radius: 8px;
+    }
+
+    .ods {
+      background-color: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      border: 2px dashed #d35400;
+    }
+
+    form {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    button {
+      background-color: #d35400;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #a84300;
+    }
+
+    footer {
+      background-color: #8e3b00;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+
+    .destaque {
+      color: #d35400;
+      font-weight: bold;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 30px;
+      }
+
+      nav a {
+        display: block;
+        margin: 8px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🌽 São João do Cerrado</h1>
+    <p>Festa Junina Cultural de Brasília - DF</p>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#programacao">Programação</a>
+    <a href="#cultura">Cultura</a>
+    <a href="#gastronomia">Gastronomia</a>
+    <a href="#ods">ODS</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <main class="container">
+
+    <section id="sobre">
+      <h2>Sobre o Evento</h2>
+      <p>
+        O <span class="destaque">São João do Cerrado</span> é uma festa cultural realizada em Brasília - DF,
+        voltada à valorização das tradições juninas, da cultura popular brasileira e da identidade regional
+        do Cerrado. O evento reúne música, dança, comidas típicas, quadrilhas, artesanato e apresentações culturais.
+      </p>
+
+      <div class="banner">
+        <h3>🎉 Tradição, cultura e alegria em um só lugar!</h3>
+        <p>Um portal criado para divulgar e organizar informações sobre a festa.</p>
+      </div>
+    </section>
+
+    <section id="programacao">
+      <h2>Programação Cultural</h2>
+      <ul class="programacao">
+        <li><strong>18h00:</strong> Abertura oficial do evento</li>
+        <li><strong>19h00:</strong> Apresentação de quadrilhas juninas</li>
+        <li><strong>20h00:</strong> Show de forró pé de serra</li>
+        <li><strong>21h30:</strong> Concurso de melhor traje caipira</li>
+        <li><strong>22h30:</strong> Encerramento com apresentação musical regional</li>
+      </ul>
+    </section>
+
+    <section id="cultura">
+      <h2>Cultura Junina no Cerrado</h2>
+      <p>
+        As festas juninas fazem parte da cultura brasileira e representam momentos de união, celebração
+        e valorização das tradições populares. Em Brasília, o São João também fortalece a presença de
+        comunidades nordestinas, artistas locais e grupos culturais.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>💃 Quadrilhas</h3>
+          <p>Apresentações tradicionais com danças, figurinos e músicas típicas.</p>
+        </div>
+
+        <div class="card">
+          <h3>🎶 Música</h3>
+          <p>Forró, baião, xote e ritmos populares animam o público.</p>
+        </div>
+
+        <div class="card">
+          <h3>🎨 Artesanato</h3>
+          <p>Espaço para valorização de artistas e produtores locais.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gastronomia">
+      <h2>Gastronomia Típica</h2>
+      <p>
+        A culinária é uma das partes mais importantes da festa. O público pode encontrar comidas típicas
+        como pamonha, canjica, milho cozido, bolo de milho, arroz doce, caldos, churrasquinho e outras delícias.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>🌽 Milho Verde</h3>
+          <p>Ingrediente principal de diversas comidas juninas.</p>
+        </div>
+
+        <div class="card">
+          <h3>🍰 Bolos Típicos</h3>
+          <p>Bolo de milho, fubá, mandioca e outras receitas regionais.</p>
+        </div>
+
+        <div class="card">
+          <h3>☕ Bebidas</h3>
+          <p>Chocolate quente, sucos e bebidas tradicionais sem álcool.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ods">
+      <h2>Objetivos de Desenvolvimento Sustentável</h2>
+
+      <div class="ods">
+        <p>
+          Este projeto está relacionado aos Objetivos de Desenvolvimento Sustentável da ONU,
+          principalmente:
+        </p>
+
+        <br>
+
+        <p>
+          <strong>ODS 8 - Trabalho Decente e Crescimento Econômico:</strong>
+          incentivo ao empreendedorismo, criatividade, inovação e valorização dos pequenos comerciantes.
+        </p>
+
+        <br>
+
+        <p>
+          <strong>ODS 11 - Cidades e Comunidades Sustentáveis:</strong>
+          fortalecimento da cultura local e preservação do patrimônio cultural.
+        </p>
+      </div>
+    </section>
+
+    <section id="local">
+      <h2>Local do Evento</h2>
+      <p>
+        Cidade: <strong>Brasília - Distrito Federal</strong>
+      </p>
+      <p>
+        O evento pode ser realizado em espaços culturais, praças públicas, centros comunitários ou áreas
+        destinadas à promoção da cultura regional.
+      </p>
+    </section>
+
+    <section id="contato">
+      <h2>Contato e Informações</h2>
+      <p>Preencha o formulário abaixo para receber informações sobre o evento.</p>
+
+      <form>
+        <label>Nome:</label>
+        <input type="text" placeholder="Digite seu nome">
+
+        <label>E-mail:</label>
+        <input type="email" placeholder="Digite seu e-mail">
+
+        <label>Mensagem:</label>
+        <textarea rows="5" placeholder="Digite sua mensagem"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p></p>
+    <p>Portal Informativo São João do Cerrado - Brasília DF</p>
+    <p>/p>
+  </footer>
+
+</body>
+</html>
